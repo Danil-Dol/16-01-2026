@@ -1,11 +1,11 @@
 <?php
 
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\TourController;
+use App\Models\Tour;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome')->with('success', 'User created successfully!');
-});
+Route::get('/', [TourController::class, 'index']);
 
 Route::get('/dashboard', function () {
     return view('dashboard');
